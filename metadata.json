@@ -1,0 +1,6 @@
+{
+  "name": "ManuComply AI",
+  "description": "Manufacturing quality compliance platform with deterministic tolerance validation, Gemini AI deviation analysis, role-based approval workflows, and audit-ready reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
